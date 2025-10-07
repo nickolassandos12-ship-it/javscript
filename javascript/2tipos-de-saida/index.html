@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+    <h1>tipos de saida em java script</h1>
+        <p>vamos aprender as diferentes formas de exibir informaçoes com java script</p>
+<body>
+    <ol>
+        <li>
+            <p>ultilizamos <code>document.getElementbyId</code> para acessar o elemento com um ID especifico</p>
+            <p>em seguida, usamos <code>textContent</code> ou <code>innerHTML</code> para mostrar o conteudo.</p>
+            <p id="tx1"></p>
+            <script>
+                document.getElementById("tx1").textContent = "este texto foi inserido com getElementById e textContent."
+            </script>
+        </li>
+        <li>
+            <h2>2. exibir com <code>document.weite()</code></h2>
+            <p>este metodo escreve diretamente no corpo da pagina. não é
+                recomendado para uso moderno,mas ainda funciona.</p>
+        </li>
+        <li>
+            <h2>3. Exibir com <code>alert()</code></h2>
+            <p>Este comando exibe uma janela de alerta para o usuário.</p>           
+            <script>
+                alert("Esta mensagem foi exibida com alert()");
+            </script>
+        </li>
+
+        <li>
+            <h2>4. Exibir com <code>console.log()</code></h2>
+            <p>Este método exibe mensagens no console do navegador (F12 -> aba Console).</p>
+            
+            <script>
+            
+                console.log("Esta é uma mensagem exibida com console.log()");
+             const nome = prompt("digite o seu nome:")
+             console.log("Nome digitado "+ nome);
+             
+             const desejafechar = confirm("olá"+ none +"deseja fechar o programa?")
+
+             if (desejafechar) {
+                console.log("o usuario escolheu fechar o programa.");
+                alert("porigrama encerrado.");
+
+             }else{
+                console.log("o usuario decidiu continuar o programa.")
+                alert("continuando no programa.")
+             }
+      
+            </script>
+
+        </li>
+    </ol>
+
+</body>
+</html>

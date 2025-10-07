@@ -1,0 +1,121 @@
+<!DOCTYPE DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Title: Variaveis</title>
+</head>
+<body>
+    <h1>Hi: Varialeveis</h1>
+    <script>
+        // /////////////////////////////
+        // // VARIÁVEIS COM "var" ///
+        // /////////////////////////////
+        console.log("=== VAR ===");
+        
+        var nome = "Joao";
+        console.log("Nome inicial:", nome);
+        
+        var nome = "Maria"; // Pode ser redeclarada
+        console.log("Nome redeclarado:", nome);
+        
+        nome = "Pedro"; // Pode ser reatribuída
+        console.log("Nome reatribuído:", nome);
+
+        // Exemplo de escopo com var
+        function testeVAR() {
+            if (true) {
+                var idade = 20;
+            }
+            // Mesmo escopo (função), valor é sobrescrito
+            if (true) { 
+                var idade = 40; 
+            }
+            console.log("Idade dentro do if:", idade); // 40
+        }
+        console.log("Idade fora do if:", idade); // 40
+        testeVAR();
+
+
+        // /////////////////////////////
+        // // VARIÁVEIS COM "let" ////
+        // /////////////////////////////
+        console.log("=== LET ===");
+        
+        let cidade = "São Paulo";
+        console.log("Cidade inicial:", cidade);
+
+        cidade = "Rio de Janeiro"; // Pode ser reatribuída
+        console.log("Cidade alterada:", cidade);
+
+        // let cidade = "Curitiba"; // ERRO: Não pode ser redeclarada no mesmo escopo
+
+        // Escopo de bloco
+        function testellet() {
+            let valor = 100;
+            if (true) {
+                let valor = 200; // Escopo diferente
+                console.log("Valor dentro do if:", valor); // 200
+            }
+            console.log("Valor fora do if:", valor); // 100
+        }
+        testellet();
+        
+        // let não permite reatribuição no mesmo escopo
+        let x = 10;
+        // let x = 30; // ERRO: let não permite reatribuição
+
+        // /////////////////////////////
+        // // VARIÁVEIS COM "const" //
+        // /////////////////////////////
+        console.log("=== VARIÁVEIS COM const ===");
+        
+        const pi = 3.14159;
+        console.log("Valor de PI:", pi);
+
+        // pi = 3.14; // ERRO: Não pode ser reatribuída
+        // const pi = 3.14; // ERRO: Não pode redeclarar
+
+        // const não permite reatribuição nem redeclaração
+        const z = 50;
+        // z = 20; // ERRO
+        // const z = 10; // ERRO
+        // console.log("const z:", z);
+        
+        // Conteúdos de objetos e arrays ainda podem ter seus conteúdos modificados
+        console.log("=== const com objetos e arrays ainda podem ter seus conteúdos modificados ===");
+        
+        const usuario = {
+            nome: "Ana",
+            idade: 25
+        };
+
+        usuario.idade = 26; // permitido (o objeto não é imutável)
+        console.log("Usuário:", usuario);
+
+        const lista = [1, 2, 3];
+        lista.push(4); // permitido
+        console.log("Lista:", lista);
+        
+        // COMPARANDO OS TIPOS
+        console.log("\n=== Comparando var, let e const ===");
+        
+        var var_x = 10;
+        var var_x = 20; // permitido
+        console.log("var x:", var_x);
+
+        let let_y = 10;
+        // let let_y = 30; // ERRO: let não permite redeclaração no mesmo escopo
+        let_y = 30; // permitido
+        console.log("let y:", let_y);
+        
+        // const não permite reatribuição nem redeclaração
+        const z = 50;
+        // z = 60; // ERRO
+        console.log("const z:", z)
+
+
+
+    </script>
+</body>
+</html>

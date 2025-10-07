@@ -1,0 +1,1 @@
+alert(' este é um js externo')
